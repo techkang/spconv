@@ -22,6 +22,9 @@
 
 [pypi-ver-113]: https://img.shields.io/pypi/v/spconv-cu113
 [pypi-ver-120]: https://img.shields.io/pypi/v/spconv-cu120
+[pypi-ver-121]: https://img.shields.io/pypi/v/spconv-cu121
+[pypi-ver-124]: https://img.shields.io/pypi/v/spconv-cu124
+[pypi-ver-126]: https://img.shields.io/pypi/v/spconv-cu126
 [pypi-ver-102]: https://img.shields.io/pypi/v/spconv-cu102
 
 [pypi-url-102]: https://pypi.org/project/spconv-cu102/
@@ -36,6 +39,12 @@
 [pypi-download-117]: https://img.shields.io/pypi/dm/spconv-cu117
 [pypi-url-120]: https://pypi.org/project/spconv-cu120/
 [pypi-download-120]: https://img.shields.io/pypi/dm/spconv-cu120
+[pypi-url-121]: https://pypi.org/project/spconv-cu121/
+[pypi-download-121]: https://img.shields.io/pypi/dm/spconv-cu121
+[pypi-url-124]: https://pypi.org/project/spconv-cu124/
+[pypi-download-124]: https://img.shields.io/pypi/dm/spconv-cu124
+[pypi-url-126]: https://pypi.org/project/spconv-cu126/
+[pypi-download-126]: https://img.shields.io/pypi/dm/spconv-cu126
 [pypi-url-cpu]: https://pypi.org/project/spconv/
 [pypi-download-cpu]: https://img.shields.io/pypi/dm/spconv
 [pypi-url-118]: https://pypi.org/project/spconv-cu118/
@@ -46,19 +55,21 @@
 
 # SpConv: Spatially Sparse Convolution Library
 [![Build Status](https://github.com/traveller59/spconv/workflows/build/badge.svg)](https://github.com/traveller59/spconv/actions?query=workflow%3Abuild) 
-![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu117)
 
 
-|                | PyPI   | Install  |Downloads  |
-| -------------- |:---------------------:| ---------------------:| ---------------------:| 
-| CPU (Linux Only) | [![PyPI Version][pypi-ver-cpu]][pypi-url-cpu] | ```pip install spconv``` | [![pypi monthly download][pypi-download-cpu]][pypi-url-cpu] | 
-| CUDA 10.2 | [![PyPI Version][pypi-ver-102]][pypi-url-102] | ```pip install spconv-cu102```| [![pypi monthly download][pypi-download-102]][pypi-url-102]| 
-| CUDA 11.3 | [![PyPI Version][pypi-ver-113]][pypi-url-113] | ```pip install spconv-cu113```| [![pypi monthly download][pypi-download-113]][pypi-url-113]| 
-| CUDA 11.4 | [![PyPI Version][pypi-ver-114]][pypi-url-114] | ```pip install spconv-cu114```| [![pypi monthly download][pypi-download-114]][pypi-url-114]|
-| CUDA 11.6 | [![PyPI Version][pypi-ver-116]][pypi-url-116] | ```pip install spconv-cu116```| [![pypi monthly download][pypi-download-116]][pypi-url-116]|
-| CUDA 11.7 | [![PyPI Version][pypi-ver-117]][pypi-url-117] | ```pip install spconv-cu117```| [![pypi monthly download][pypi-download-117]][pypi-url-117]| 
-| CUDA 11.8 | [![PyPI Version][pypi-ver-118]][pypi-url-118] | ```pip install spconv-cu118```| [![pypi monthly download][pypi-download-118]][pypi-url-118]| 
-| CUDA 12.0 | [![PyPI Version][pypi-ver-120]][pypi-url-120] | ```pip install spconv-cu120```| [![pypi monthly download][pypi-download-120]][pypi-url-120]| 
+|                | PyPI   | Python Version | Install  |Downloads  |
+| -------------- |:---------------------:| ---------------------:| ---------------------:| ---------------------:|
+| CPU (Linux Only) | [![PyPI Version][pypi-ver-cpu]][pypi-url-cpu] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv) | ```pip install spconv``` | [![pypi monthly download][pypi-download-cpu]][pypi-url-cpu] |
+| CUDA 10.2 | [![PyPI Version][pypi-ver-102]][pypi-url-102] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu102) | ```pip install spconv-cu102```| [![pypi monthly download][pypi-download-102]][pypi-url-102]|
+| CUDA 11.3 | [![PyPI Version][pypi-ver-113]][pypi-url-113] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu113) | ```pip install spconv-cu113```| [![pypi monthly download][pypi-download-113]][pypi-url-113]|
+| CUDA 11.4 | [![PyPI Version][pypi-ver-114]][pypi-url-114] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu114) | ```pip install spconv-cu114```| [![pypi monthly download][pypi-download-114]][pypi-url-114]|
+| CUDA 11.6 | [![PyPI Version][pypi-ver-116]][pypi-url-116] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu116) | ```pip install spconv-cu116```| [![pypi monthly download][pypi-download-116]][pypi-url-116]|
+| CUDA 11.7 | [![PyPI Version][pypi-ver-117]][pypi-url-117] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu117) | ```pip install spconv-cu117```| [![pypi monthly download][pypi-download-117]][pypi-url-117]|
+| CUDA 11.8 | [![PyPI Version][pypi-ver-118]][pypi-url-118] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu118) | ```pip install spconv-cu118```| [![pypi monthly download][pypi-download-118]][pypi-url-118]|
+| CUDA 12.0 | [![PyPI Version][pypi-ver-120]][pypi-url-120] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu120) | ```pip install spconv-cu120```| [![pypi monthly download][pypi-download-120]][pypi-url-120]|
+| CUDA 12.1 | [![PyPI Version][pypi-ver-121]][pypi-url-121] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu121) | ```pip install spconv-cu121```| [![pypi monthly download][pypi-download-121]][pypi-url-121]|
+| CUDA 12.4 | [![PyPI Version][pypi-ver-124]][pypi-url-124] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu124) | ```pip install spconv-cu124```| [![pypi monthly download][pypi-download-124]][pypi-url-124]|
+| CUDA 12.6 | [![PyPI Version][pypi-ver-126]][pypi-url-126] | ![pypi versions](https://img.shields.io/pypi/pyversions/spconv-cu126) | ```pip install spconv-cu126```| [![pypi monthly download][pypi-download-126]][pypi-url-126]|
 
 
 ```spconv``` is a project that provide heavily-optimized sparse convolution implementation with tensor core support. check [benchmark](docs/BENCHMARK.md) to see how fast spconv 2.x runs.
@@ -141,6 +152,12 @@ For Linux users, you need to install pip >= 20.3 first to install prebuilt.
 ```pip install spconv-cu117``` for CUDA 11.7
 
 ```pip install spconv-cu120``` for CUDA 12.0
+
+```pip install spconv-cu121``` for CUDA 12.1
+
+```pip install spconv-cu124``` for CUDA 12.4
+
+```pip install spconv-cu126``` for CUDA 12.6
 
 **NOTE** It's safe to have different **minor** cuda version between system and conda (pytorch) in **CUDA >= 11.0** because of [CUDA Minor Version Compatibility](https://docs.nvidia.com/deploy/cuda-compatibility/#minor-version-compatibility). For example, you can use spconv-cu114 with anaconda version of pytorch cuda 11.1 in a OS with CUDA 11.2 installed.
 
